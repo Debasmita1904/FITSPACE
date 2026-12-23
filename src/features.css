@@ -1,0 +1,26 @@
+.side-panel{position:absolute;z-index:1001;right:20px;top:88px;bottom:20px;width:min(340px,calc(100vw - 32px));display:flex;flex-direction:column;gap:10px;padding:18px;background:#141914f2;border:1px solid #c8b58c59;color:#f1f0e9;font-size:12px}
+.side-panel header{display:flex;align-items:center;gap:10px}
+.side-panel header b{flex:1}
+.side-panel small{display:block;color:#c6b185;font-size:9px;margin:3px 0}
+.side-panel button{background:none;border:1px solid #c8b58c40;color:inherit;cursor:pointer;padding:6px 9px;text-align:left}
+.side-panel button:hover{background:#343d30}
+.side-panel .scroll{flex:1;overflow-y:auto;min-height:60px}
+.online{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b4c18e}
+.bubble{margin:0 30px 8px 0;padding:10px 12px;background:#262e23;line-height:1.6;border-radius:2px 12px 12px}
+.bubble.mine{margin:0 0 8px 30px;background:#c8b58c;color:#141914;border-radius:12px 2px 12px 12px}
+.options{display:flex;flex-wrap:wrap;gap:5px;max-height:92px;overflow-y:auto}
+.options button{font-size:10px}
+.price{border:1px solid #c8b58c59;padding:10px 12px}
+.price b{display:block;font-size:22px;color:#c8b58c}
+.price small{font-size:9px;color:#9fa396}
+@media(min-width:701px){.detail-panel{top:88px;max-height:calc(100% - 108px);overflow-y:auto}}
+.ask{display:flex;gap:6px}
+.ask input{flex:1;min-width:0;background:#0f130f;border:1px solid #c8b58c40;color:inherit;padding:8px}
+.side-panel .product{display:flex;gap:14px;width:100%;margin-bottom:8px;align-items:center}
+.tub{display:inline-grid;place-items:center;flex:none;width:52px;height:68px;border-radius:8px;border-top:9px solid #f1f0e9}
+.tub i{width:100%;text-align:center;background:#c8b58c;color:#141914;font:700 9px sans-serif;padding:5px 0}
+.product-detail dt{color:#c6b185;margin-top:12px}.product-detail dd{margin:3px 0}
+.side-panel footer{color:#9fa396;font-size:10px}
+@media(max-width:700px){.side-panel{top:40%;right:12px;bottom:12px}}
+.intro-copy{transition:opacity .6s}
+.intro-copy.inside{opacity:0}
